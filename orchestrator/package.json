@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@apollo/client": "^4.0.11",
+    "@playwright/test": "^1.57.0",
+    "graphql": "^16.12.0",
+    "react-router-dom": "^7.11.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.2"
+  }
+}

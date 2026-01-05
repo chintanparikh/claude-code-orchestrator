@@ -1,0 +1,12 @@
+#!/bin/bash
+# Wrapper script that uses the correct Ruby version via asdf
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+# Use asdf Ruby if available
+if [ -x "$HOME/.asdf/shims/bundle" ]; then
+  exec "$HOME/.asdf/shims/bundle" exec ruby bin/orchestrate "$@"
+else
+  exec bundle exec ruby bin/orchestrate "$@"
+fi

@@ -1,0 +1,41 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+ruby ">= 3.1.0"
+
+# CLI and user interaction
+gem "thor", "~> 1.3"
+gem "tty-prompt", "~> 0.23"
+gem "tty-spinner", "~> 0.9"
+gem "tty-table", "~> 0.12"
+gem "pastel", "~> 0.8"
+
+# HTTP and API
+gem "faraday", "~> 2.9"
+gem "faraday-retry", "~> 2.2"
+
+# Web dashboard
+gem "sinatra", "~> 4.0"
+gem "rackup", "~> 2.1"
+gem "puma", "~> 6.4"
+
+# Parallel execution
+gem "parallel", "~> 1.24"
+
+# Process management
+gem "childprocess", "~> 5.0"
+
+# Development
+group :development, :test do
+  gem "rspec", "~> 3.13"
+  gem "rubocop", "~> 1.60"
+  gem "rubocop-rspec", "~> 2.26"
+  gem "pry", "~> 0.14"
+end
+gem 'discard'
+
+gem "webmock", "~> 3.26", group: :test
+gem 'aasm', '~> 5.5'
+
+gem "rails", "~> 7.2"
